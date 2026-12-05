@@ -47,8 +47,8 @@ function Home() {
           <p>
             I am a Senior Research Scientist at <a href="https://about.google/" className="link-quiet">
               Google
-            </a>, working on foundational AI for healthcare. I also hold a future faculty appointment as a 
-            tenure-track Assistant Professor in the Data Science and AI Institute at {" "}
+            </a>, working on foundational AI for healthcare.  I am also an incoming tenure-track 
+            Assistant Professor in the Data Science and AI Institute at {" "}
             <a href="https://www.jhu.edu/" className="link-quiet">
               Johns Hopkins University
             </a>. 
