@@ -5,7 +5,7 @@ import { a as HeartPulse, c as Database, d as ArrowRight, f as Activity, i as Ne
 import { t as Slot } from "../_libs/radix-ui__react-slot.mjs";
 import { n as clsx, t as cva } from "../_libs/class-variance-authority+clsx.mjs";
 import { t as twMerge } from "../_libs/tailwind-merge.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/research-CgAE7LpG.js
+//#region node_modules/.nitro/vite/services/ssr/assets/research-D_bZENjL.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var research_noisy_labels_default = "/assets/research-noisy-labels-DmYrKYu_.jpg";
@@ -193,7 +193,7 @@ var impactAreas = [
 			},
 			{
 				title: "Time-Series Analysis via Low-Rank Matrix Factorization Applied to Infant-Sleep Data",
-				badge: "NeurIPS",
+				badge: "NeurIPS ML4H",
 				href: "https://arxiv.org/pdf/1904.04780"
 			}
 		]

@@ -32,12 +32,12 @@ export const Route = createFileRoute("/research")({
       { title: "Research — Sheng Liu" },
       {
         name: "description",
-        content: "Auditable AI systems for reliable learning, controllable reasoning, and biomedicine.",
+        content: "Adaptive AI systems for reliable learning, controllable reasoning, and biomedicine.",
       },
       { property: "og:title", content: "Research — Sheng Liu" },
       {
         property: "og:description",
-        content: "Auditable AI systems for reliable learning, controllable reasoning, and biomedicine.",
+        content: "Adaptive AI systems for reliable learning, controllable reasoning, and biomedicine.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -84,7 +84,7 @@ const researchAreas: ResearchArea[] = [
   },
   {
     number: "02",
-    title: "Controllable and Auditable Reasoning",
+    title: "Controllable and Adaptive Reasoning",
     description:
       "Powerful models are not enough. We need to control how they reason, adapt their behavior at inference time, and understand why their outputs change (with human language as feedback).",
     keywords: ["Steering", "Adaptation", "Interpretability"],
@@ -101,18 +101,18 @@ const researchAreas: ResearchArea[] = [
   },
   {
     number: "03",
-    title: "Agentic AI with Verifiable Actions",
+    title: "Agentic AI with Reliable Actions",
     description:
       "AI systems that gather evidence, use tools, and take multi-step actions while preserving a transparent and inspectable decision trail.",
     keywords: ["Tool use", "Multi-agent systems", "Self-audit"],
     selectedWork: [
       { title: "OctoTools: an agentic framework with extensible tools", badge: "NAACL, Best Paper", href: "https://arxiv.org/abs/2502.11271" },
-      { title: "CEREBRA: a multidisciplinary agentic AI system for dementia characterization and risk assessment", badge: "Under Review @ Nature Medicine", href: "https://cerebra-health.com/" },
+      { title: "CEREBRA: a multidisciplinary agentic AI system for dementia characterization and risk assessment", badge: "Nature BME", href: "https://cerebra-health.com/" },
       { title: "In-the-flow agentic system optimization for effective planning and tool use", badge: "ICLR, Oral", href: "https://arxiv.org/pdf/2510.05592" },
     ],
     figures: [
       { title: "Extensible reasoning tools", visual: "tools", image: octotools },
-      { title: "Auditable clinical agents", visual: "clinical", image: cerebra_a },
+      { title: "Adaptive clinical agents", visual: "clinical", image: cerebra_a },
     ],
   },
 ];
@@ -136,9 +136,9 @@ const impactAreas: ImpactArea[] = [
     visual: "clinical" as const,
     image: cerebra_b,
     selectedWork: [
-      { title: "CEREBRA: an agentic AI system for dementia characterization and risk assessment", badge: "Under Review @ Nature Medicine" },
+      { title: "CEREBRA: an agentic AI system for dementia characterization and risk assessment", badge: "Nature BME" },
       { title: "Generalizable deep learning model for early Alzheimer's disease detection from structural MRIs", badge: "Scientific Reports", href: "https://www.nature.com/articles/s41598-022-20674-x" },
-       { title: "Time-Series Analysis via Low-Rank Matrix Factorization Applied to Infant-Sleep Data", badge: "NeurIPS ML4H", href: "https://arxiv.org/pdf/1904.04780" },
+      { title: "Time-Series Analysis via Low-Rank Matrix Factorization Applied to Infant-Sleep Data", badge: "NeurIPS ML4H", href: "https://arxiv.org/pdf/1904.04780" },
     
     ],
   },
@@ -201,7 +201,7 @@ function Framework() {
   ];
 
   return (
-    <figure aria-label="Auditable AI for biomedicine research framework" className="w-full">
+    <figure aria-label="Reliable and Adaptive AI for biomedicine research framework" className="w-full">
       <figcaption className="mb-4 text-center text-[11px] font-medium text-foreground/70">
         Heterogeneous biomedical evidence
       </figcaption>
@@ -230,7 +230,7 @@ function Framework() {
       </div>
 
       <div className="mx-auto h-4 w-px bg-rule" />
-      <p className="text-center text-[11px] font-medium text-foreground/75">Auditable AI for real-world biomedicine</p>
+      <p className="text-center text-[11px] font-medium text-foreground/75">Reliable and Adaptive AI for real-world biomedicine</p>
       <div className="mt-3 grid grid-cols-3 gap-3 text-center text-[10px] leading-tight text-muted-foreground">
         <div>
           <Stethoscope className="mx-auto mb-1 size-[18px] text-primary" strokeWidth={1.4} />
@@ -318,7 +318,7 @@ function Research() {
         <p className="eyebrow mb-4">Research overview</p>
         <div className="grid gap-10 md:grid-cols-[1.05fr_0.95fr] md:items-center md:gap-12">
           <div className="pt-1">
-            <h1 className="font-display text-4xl leading-[1.05] sm:text-5xl">Auditable AI<br />for Biomedicine</h1>
+            <h1 className="font-display text-4xl leading-[1.05] sm:text-5xl">Reliable and Adaptive AI<br />for Biomedicine</h1>
             <p className="font-display text-lg italic text-foreground/75">Reliable evidence. Controllable reasoning. Auditable action.</p>
             <p className="mt-3 text-sm leading-relaxed text-foreground/80">
               I develop AI systems that can reason, adapt, and act in complex real-world environments—turning heterogeneous evidence into trustworthy decisions, scientific discoveries, and better paths to treatment.

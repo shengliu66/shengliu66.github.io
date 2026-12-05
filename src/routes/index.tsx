@@ -4,17 +4,17 @@ import { allNews } from "@/lib/news";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Sheng Liu — Auditable AI Systems for Biomedicine" },
+      { title: "Sheng Liu — Reliable and Adaptive AI for Biomedicine" },
       {
         name: "description",
         content:
-          "Sheng Liu is a postdoctoral researcher at Stanford University building reliable and auditable AI systems for biomedicine.",
+          "Sheng Liu is a researcher building reliable and adaptive AI for biomedicine.",
       },
-      { property: "og:title", content: "Sheng Liu — Auditable AI Systems for Biomedicine" },
+      { property: "og:title", content: "Sheng Liu — Reliable and Adaptive AI for Biomedicine" },
       {
         property: "og:description",
         content:
-          "Postdoctoral researcher at Stanford working on reliable, auditable AI systems for biomedicine.",
+          "Researcher working on reliable, adaptive AI for biomedicine.",
       },
     ],
   }),
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/")({
 const focus = [
   {
     k: "Robustness",
-    v: "Handle noisy, imperfect data, and bias — learning that stays reliable when the data is not.",
+    v: "Handle noisy, imperfect data, and bias — training that stays reliable when the data is not.",
   },
   {
     k: "Steerability",
@@ -41,28 +41,32 @@ function Home() {
     <div className="fade-up mx-auto w-full max-w-2xl space-y-20">
       <section>
         <h2 className="font-display mb-8 max-w-xl text-2xl font-light italic leading-snug tracking-tight text-foreground">
-          Auditable AI Systems for Biomedicine
+          Reliable and Adaptive AI for Biomedicine
         </h2>
         <div className="space-y-6 text-[17px] leading-relaxed text-foreground/90">
           <p>
-            I am a Postdoctoral Researcher at{" "}
+            I am a Senior Research Scientist at Google Research, working on foundational AI for healthcare, 
+            and an incoming tenure-track Assistant Professor in the Data Science and AI Institute at {" "}
+            <a href="https://www.jhu.edu/" className="link-quiet">
+              Johns Hopkins University
+            </a>. 
+            Previously, I was a Postdoctoral Researcher at{" "}
             <a href="https://stanford.edu" className="link-quiet">
               Stanford University
-            </a>
-            , working with Prof. James Zou and Prof. Lei Xing. I earned my PhD in Data Science from
-            New York University, where I was fortunate to work with Carlos Fernandez-Granda, Narges
-            Razavian, and Kyunghyun Cho.
+            </a>, working with Prof. James Zou and Prof. Lei Xing. I earned my PhD in Data Science 
+            from New York University, where I was fortunate to work with Carlos Fernandez-Granda, Narges
+             Razavian, and Kyunghyun Cho.
           </p>
           <p>
-            My research builds reliable and auditable AI systems that can reason, adapt, and act in
-            complex real-world environments. I develop methods for robust learning, controllable
-            inference, and agentic AI, with a particular focus on biomedicine—where I am interested
-            in turning heterogeneous evidence into trustworthy decisions, scientific discoveries,
-            and ultimately better paths to treatment.
+            My research focuses on building reliable and auditable AI systems that can reason, adapt, and act 
+            in complex real-world environments. I develop methods for robust learning, controllable inference, 
+            and agentic AI, with a particular emphasis on scientific discovery and biomedicine. My long-term goal 
+            is to build AI that accelerate scientific discovery, deepen our understanding of diseases, and 
+            guide the development of new treatments, particularly for aging and neurodegenerative diseases.
           </p>
           <p>
             Outside of academia, I play tennis and am a certified scuba diver and surfer. Some of
-            that lives on the <Link to="/gallery" className="link-quiet">gallery</Link> page.
+            that lives on the <Link to="/gallery" className="link-quiet">Elsewhere</Link> page.
           </p>
         </div>
       </section>

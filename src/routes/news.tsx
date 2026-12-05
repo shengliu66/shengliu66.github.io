@@ -8,7 +8,7 @@ export const Route = createFileRoute("/news")({
       {
         name: "description",
         content:
-          "Latest news from Sheng Liu: papers, invited talks, workshops, and service in machine learning and AI for healthcare.",
+          "Latest news from Sheng Liu: papers, invited talks, workshops, and service in machine learning and AI for biomedicine.",
       },
       { property: "og:title", content: "News — Sheng Liu" },
       {
