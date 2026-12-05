@@ -5,7 +5,7 @@ import { a as HeartPulse, c as Database, d as ArrowRight, f as Activity, i as Ne
 import { t as Slot } from "../_libs/radix-ui__react-slot.mjs";
 import { n as clsx, t as cva } from "../_libs/class-variance-authority+clsx.mjs";
 import { t as twMerge } from "../_libs/tailwind-merge.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/research-D_bZENjL.js
+//#region node_modules/.nitro/vite/services/ssr/assets/research-CLf__K-2.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var research_noisy_labels_default = "/assets/research-noisy-labels-DmYrKYu_.jpg";
@@ -98,7 +98,7 @@ var researchAreas = [
 	},
 	{
 		number: "02",
-		title: "Controllable and Auditable Reasoning",
+		title: "Controllable and Adaptive Reasoning",
 		description: "Powerful models are not enough. We need to control how they reason, adapt their behavior at inference time, and understand why their outputs change (with human language as feedback).",
 		keywords: [
 			"Steering",
@@ -138,7 +138,7 @@ var researchAreas = [
 	},
 	{
 		number: "03",
-		title: "Agentic AI with Verifiable Actions",
+		title: "Agentic AI with Reliable Actions",
 		description: "AI systems that gather evidence, use tools, and take multi-step actions while preserving a transparent and inspectable decision trail.",
 		keywords: [
 			"Tool use",
@@ -153,7 +153,7 @@ var researchAreas = [
 			},
 			{
 				title: "CEREBRA: a multidisciplinary agentic AI system for dementia characterization and risk assessment",
-				badge: "Under Review @ Nature Medicine",
+				badge: "Nature BME",
 				href: "https://cerebra-health.com/"
 			},
 			{
@@ -167,7 +167,7 @@ var researchAreas = [
 			visual: "tools",
 			image: research_octotools_default
 		}, {
-			title: "Auditable clinical agents",
+			title: "Adaptive clinical agents",
 			visual: "clinical",
 			image: research_cerebra_a_default
 		}]
@@ -184,7 +184,7 @@ var impactAreas = [
 		selectedWork: [
 			{
 				title: "CEREBRA: an agentic AI system for dementia characterization and risk assessment",
-				badge: "Under Review @ Nature Medicine"
+				badge: "Nature BME"
 			},
 			{
 				title: "Generalizable deep learning model for early Alzheimer's disease detection from structural MRIs",
@@ -285,7 +285,7 @@ function Framework() {
 		}
 	];
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("figure", {
-		"aria-label": "Auditable AI for biomedicine research framework",
+		"aria-label": "Reliable and Adaptive AI for biomedicine research framework",
 		className: "w-full",
 		children: [
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("figcaption", {
@@ -347,7 +347,7 @@ function Framework() {
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "mx-auto h-4 w-px bg-rule" }),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 				className: "text-center text-[11px] font-medium text-foreground/75",
-				children: "Auditable AI for real-world biomedicine"
+				children: "Reliable and Adaptive AI for real-world biomedicine"
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 				className: "mt-3 grid grid-cols-3 gap-3 text-center text-[10px] leading-tight text-muted-foreground",
@@ -528,7 +528,7 @@ function Research() {
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h1", {
 								className: "font-display text-4xl leading-[1.05] sm:text-5xl",
 								children: [
-									"Auditable AI",
+									"Reliable and Adaptive AI",
 									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("br", {}),
 									"for Biomedicine"
 								]

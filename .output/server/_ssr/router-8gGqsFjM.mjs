@@ -4,7 +4,7 @@ import { n as require_react } from "../_libs/@radix-ui/react-compose-refs+[...].
 import { n as require_jsx_runtime, t as QueryClientProvider } from "../_libs/react+tanstack__react-query.mjs";
 import { c as HeadContent, d as Outlet, f as lazyRouteComponent, g as useRouter, h as Link, m as createRootRouteWithContext, p as createFileRoute, s as Scripts, u as createRouter } from "../_libs/@tanstack/react-router+[...].mjs";
 import { t as QueryClient } from "../_libs/tanstack__query-core.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-CDa34nkS.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-8gGqsFjM.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var styles_default = "/assets/styles-BZFx0Ud-.css";
@@ -299,21 +299,21 @@ function RootComponent() {
 		})
 	});
 }
-var $$splitComponentImporter$3 = () => import("./routes-COlNQd5O.mjs");
+var $$splitComponentImporter$3 = () => import("./routes-BKfmzrPw.mjs");
 var Route$3 = createFileRoute("/")({
 	head: () => ({ meta: [
-		{ title: "Sheng Liu — Auditable AI Systems for Biomedicine" },
+		{ title: "Sheng Liu — Reliable and Adaptive AI for Biomedicine" },
 		{
 			name: "description",
-			content: "Sheng Liu is a postdoctoral researcher at Stanford University building reliable and auditable AI systems for biomedicine."
+			content: "Sheng Liu is a researcher building reliable and adaptive AI for biomedicine."
 		},
 		{
 			property: "og:title",
-			content: "Sheng Liu — Auditable AI Systems for Biomedicine"
+			content: "Sheng Liu — Reliable and Adaptive AI for Biomedicine"
 		},
 		{
 			property: "og:description",
-			content: "Postdoctoral researcher at Stanford working on reliable, auditable AI systems for biomedicine."
+			content: "Researcher working on reliable, adaptive AI for biomedicine."
 		}
 	] }),
 	component: lazyRouteComponent($$splitComponentImporter$3, "component")
@@ -343,7 +343,7 @@ var Route$1 = createFileRoute("/news")({
 		{ title: "News — Sheng Liu" },
 		{
 			name: "description",
-			content: "Latest news from Sheng Liu: papers, invited talks, workshops, and service in machine learning and AI for healthcare."
+			content: "Latest news from Sheng Liu: papers, invited talks, workshops, and service in machine learning and AI for biomedicine."
 		},
 		{
 			property: "og:title",
@@ -356,13 +356,13 @@ var Route$1 = createFileRoute("/news")({
 	] }),
 	component: lazyRouteComponent($$splitComponentImporter$1, "component")
 });
-var $$splitComponentImporter = () => import("./research-D_bZENjL.mjs");
+var $$splitComponentImporter = () => import("./research-CLf__K-2.mjs");
 var Route = createFileRoute("/research")({
 	head: () => ({ meta: [
 		{ title: "Research — Sheng Liu" },
 		{
 			name: "description",
-			content: "Auditable AI systems for reliable learning, controllable reasoning, and biomedicine."
+			content: "Adaptive AI systems for reliable learning, controllable reasoning, and biomedicine."
 		},
 		{
 			property: "og:title",
@@ -370,7 +370,7 @@ var Route = createFileRoute("/research")({
 		},
 		{
 			property: "og:description",
-			content: "Auditable AI systems for reliable learning, controllable reasoning, and biomedicine."
+			content: "Adaptive AI systems for reliable learning, controllable reasoning, and biomedicine."
 		},
 		{
 			property: "og:type",

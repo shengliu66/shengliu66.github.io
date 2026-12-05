@@ -1,12 +1,12 @@
 import { n as require_jsx_runtime } from "../_libs/react+tanstack__react-query.mjs";
 import { t as allNews } from "./news-NL060wa0.mjs";
 import { h as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-COlNQd5O.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-BKfmzrPw.js
 var import_jsx_runtime = require_jsx_runtime();
 var focus = [
 	{
 		k: "Robustness",
-		v: "Handle noisy, imperfect data, and bias — learning that stays reliable when the data is not."
+		v: "Handle noisy, imperfect data, and bias — training that stays reliable when the data is not."
 	},
 	{
 		k: "Steerability",
@@ -23,12 +23,25 @@ function Home() {
 		children: [
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
 				className: "font-display mb-8 max-w-xl text-2xl font-light italic leading-snug tracking-tight text-foreground",
-				children: "Auditable AI Systems for Biomedicine"
+				children: "Reliable and Adaptive AI for Biomedicine"
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 				className: "space-y-6 text-[17px] leading-relaxed text-foreground/90",
 				children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
-						"I am a Postdoctoral Researcher at",
+						"I am a Senior Research Scientist at ",
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+							href: "https://about.google/",
+							className: "link-quiet",
+							children: "Google"
+						}),
+						", working on foundational AI for healthcare, and an incoming Tenure-track Assistant Professor in the Data Science and AI Institute at ",
+						" ",
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+							href: "https://www.jhu.edu/",
+							className: "link-quiet",
+							children: "Johns Hopkins University"
+						}),
+						". Previously, I was a Postdoctoral Researcher at",
 						" ",
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
 							href: "https://stanford.edu",
@@ -37,13 +50,13 @@ function Home() {
 						}),
 						", working with Prof. James Zou and Prof. Lei Xing. I earned my PhD in Data Science from New York University, where I was fortunate to work with Carlos Fernandez-Granda, Narges Razavian, and Kyunghyun Cho."
 					] }),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "My research builds reliable and auditable AI systems that can reason, adapt, and act in complex real-world environments. I develop methods for robust learning, controllable inference, and agentic AI, with a particular focus on biomedicine—where I am interested in turning heterogeneous evidence into trustworthy decisions, scientific discoveries, and ultimately better paths to treatment." }),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "My research focuses on building reliable and auditable AI systems that can reason, adapt, and act in complex real-world environments. I develop methods for robust learning, controllable inference, and agentic AI, with a particular emphasis on scientific discovery and biomedicine. My long-term goal is to build AI that accelerate scientific discovery, deepen our understanding of diseases, and guide the development of new treatments, particularly for aging and neurodegenerative diseases." }),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
 						"Outside of academia, I play tennis and am a certified scuba diver and surfer. Some of that lives on the ",
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Link, {
 							to: "/gallery",
 							className: "link-quiet",
-							children: "gallery"
+							children: "Elsewhere"
 						}),
 						" page."
 					] })
