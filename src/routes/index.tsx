@@ -45,14 +45,15 @@ function Home() {
         </h2>
         <div className="space-y-6 text-[17px] leading-relaxed text-foreground/90">
           <p>
-            I am a Senior Research Scientist at <a href="https://about.google/" className="link-quiet">
+            {/* I am a Senior Research Scientist at <a href="https://about.google/" className="link-quiet">
               Google
             </a>, working on foundational AI for healthcare.  I am also an incoming tenure-track 
             Assistant Professor at {" "}
             <a href="https://www.jhu.edu/" className="link-quiet">
               Johns Hopkins University
             </a>. 
-            Previously, I was a Postdoctoral Researcher at{" "}
+            Previously,  */}
+            I am a Postdoctoral Researcher at{" "}
             <a href="https://stanford.edu" className="link-quiet">
               Stanford University
             </a>, working with Prof. James Zou and Prof. Lei Xing. I earned my PhD in Data Science 
