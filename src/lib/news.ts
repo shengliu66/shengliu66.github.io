@@ -42,7 +42,7 @@ export const news: NewsGroup[] = [
         date: "11",
         text: "Our multidisciplinary AI agentic board is accepted at Nature BME.",
         highlight: "Nature BME",
-        href: "https://arxiv.org/abs/2603.21597",
+        href: "",
         featured: true,
       },
       

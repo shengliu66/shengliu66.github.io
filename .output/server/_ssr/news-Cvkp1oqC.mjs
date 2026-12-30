@@ -1,4 +1,4 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/news-Dp6N5r-p.js
+//#region node_modules/.nitro/vite/services/ssr/assets/news-Cvkp1oqC.js
 var news = [
 	{
 		year: "2026",
@@ -27,7 +27,7 @@ var news = [
 			{
 				year: "2026",
 				date: "11",
-				text: "Cerebra accepted at Nature BME.",
+				text: "Our multidisciplinary AI agentic board is accepted at Nature BME.",
 				highlight: "Nature BME",
 				href: "https://arxiv.org/abs/2603.21597",
 				featured: true
@@ -45,8 +45,7 @@ var news = [
 				date: "03",
 				text: "Introducing Cerebra, a multidisciplinary AI board for dementia characterization and risk assessment, evaluated across three million patients from four healthcare systems.",
 				highlight: "Cerebra",
-				href: "https://arxiv.org/abs/2603.21597",
-				featured: true
+				href: "https://arxiv.org/abs/2603.21597"
 			},
 			{
 				year: "2026",
