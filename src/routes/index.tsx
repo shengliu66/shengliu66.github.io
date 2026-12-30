@@ -45,15 +45,15 @@ function Home() {
         </h2>
         <div className="space-y-6 text-[17px] leading-relaxed text-foreground/90">
           <p>
-            {/* I am a Senior Research Scientist at <a href="https://about.google/" className="link-quiet">
+            I am a Senior Research Scientist at <a href="https://about.google/" className="link-quiet">
               Google
             </a>, working on foundational AI for healthcare.  I am also an incoming tenure-track 
             Assistant Professor at {" "}
             <a href="https://www.jhu.edu/" className="link-quiet">
               Johns Hopkins University
             </a>. 
-            Previously,  */}
-            I am a Postdoctoral Researcher at{" "}
+            Previously, 
+            I was a Postdoctoral Researcher at{" "}
             <a href="https://stanford.edu" className="link-quiet">
               Stanford University
             </a>, working with Prof. James Zou and Prof. Lei Xing. I earned my PhD in Data Science 
@@ -65,7 +65,7 @@ function Home() {
             in complex real-world environments. I develop methods for robust learning, controllable inference, 
             and agentic AI, with a particular emphasis on scientific discovery and biomedicine. My long-term goal 
             is to build AI that accelerate scientific discovery, deepen our understanding of diseases, and 
-            guide the development of new treatments, particularly for aging and neurodegenerative diseases.
+            guide the development of new treatments, particularly in the areas of metabolism, aging, and neurodegenerative diseases.
           </p>
           <p>
             Outside of academia, I play tennis and am a certified scuba diver and surfer. Some of
