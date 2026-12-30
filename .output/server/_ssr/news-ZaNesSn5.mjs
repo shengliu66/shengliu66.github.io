@@ -1,4 +1,4 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/news-BR93Do3Y.js
+//#region node_modules/.nitro/vite/services/ssr/assets/news-ZaNesSn5.js
 var news = [
 	{
 		year: "2026",
@@ -35,7 +35,7 @@ var news = [
 			{
 				year: "2026",
 				date: "7",
-				text: "TextGrad, AgentFlow, and OctoTools have collectively attracted 7,000+ GitHub stars.",
+				text: "Opensourced projects e.g. TextGrad, OctoTools have collectively attracted 7,000+ GitHub stars.",
 				highlight: "7,000+ GitHub stars",
 				featured: true
 			},
