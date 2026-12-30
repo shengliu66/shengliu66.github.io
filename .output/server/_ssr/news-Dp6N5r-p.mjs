@@ -1,4 +1,4 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/news-DgZb4qI7.js
+//#region node_modules/.nitro/vite/services/ssr/assets/news-Dp6N5r-p.js
 var news = [
 	{
 		year: "2026",
@@ -22,8 +22,7 @@ var news = [
 				date: "12",
 				text: "Orgnaizing NeurIPS GenAI for Healthcare workshop",
 				highlight: "GenAI for Healthcare",
-				href: "https://genai4health.github.io/2026-NeurIPS/",
-				featured: true
+				href: "https://genai4health.github.io/2026-NeurIPS/"
 			},
 			{
 				year: "2026",
@@ -31,14 +30,6 @@ var news = [
 				text: "Cerebra accepted at Nature BME.",
 				highlight: "Nature BME",
 				href: "https://arxiv.org/abs/2603.21597",
-				featured: true
-			},
-			{
-				year: "2026",
-				date: "04",
-				text: "GPT-Radplan: AI system for radiotherapy treatment planning received Best in Therapy",
-				highlight: "AAPM Best in Therapy",
-				href: "https://pubmed.ncbi.nlm.nih.gov/40664228/",
 				featured: true
 			},
 			{

@@ -1,7 +1,7 @@
 import { n as require_jsx_runtime } from "../_libs/react+tanstack__react-query.mjs";
-import { t as allNews } from "./news-DgZb4qI7.mjs";
+import { t as allNews } from "./news-Dp6N5r-p.mjs";
 import { h as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-CoXdvz2F.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-BFEbO6Oq.js
 var import_jsx_runtime = require_jsx_runtime();
 var focus = [
 	{

@@ -40,7 +40,7 @@ export const news: NewsGroup[] = [
       {
         year: "2026",
         date: "11",
-        text: "Cerebra accepted at Nature BME.",
+        text: "Our multidisciplinary AI agentic board is accepted at Nature BME.",
         highlight: "Nature BME",
         href: "https://arxiv.org/abs/2603.21597",
         featured: true,
@@ -68,7 +68,6 @@ export const news: NewsGroup[] = [
         text: "Introducing Cerebra, a multidisciplinary AI board for dementia characterization and risk assessment, evaluated across three million patients from four healthcare systems.",
         highlight: "Cerebra",
         href: "https://arxiv.org/abs/2603.21597",
-        featured: true,
       },
       {
         year: "2026",
