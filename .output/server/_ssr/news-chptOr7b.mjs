@@ -1,6 +1,6 @@
 import { n as require_jsx_runtime } from "../_libs/react+tanstack__react-query.mjs";
-import { n as news } from "./news-B6zH07a7.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/news-CfTzcjjz.js
+import { n as news } from "./news-DgZb4qI7.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/news-chptOr7b.js
 var import_jsx_runtime = require_jsx_runtime();
 function News() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {

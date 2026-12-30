@@ -36,7 +36,6 @@ export const news: NewsGroup[] = [
         text: "Orgnaizing NeurIPS GenAI for Healthcare workshop",
         highlight: "GenAI for Healthcare",
         href: "https://genai4health.github.io/2026-NeurIPS/",
-        featured: true,
       },
       {
         year: "2026",
@@ -47,14 +46,14 @@ export const news: NewsGroup[] = [
         featured: true,
       },
       
-      {
-        year: "2026",
-        date: "04",
-        text: "GPT-Radplan: AI system for radiotherapy treatment planning received Best in Therapy",
-        highlight: "AAPM Best in Therapy",
-        href: "https://pubmed.ncbi.nlm.nih.gov/40664228/",
-        featured: true,
-      },
+      // {
+      //   year: "2026",
+      //   date: "04",
+      //   text: "GPT-Radplan: AI system for radiotherapy treatment planning received Best in Therapy",
+      //   highlight: "AAPM Best in Therapy",
+      //   href: "https://pubmed.ncbi.nlm.nih.gov/40664228/",
+      //   featured: true,
+      // },
       {
         year: "2026",
         date: "04",

@@ -1,4 +1,4 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/news-B6zH07a7.js
+//#region node_modules/.nitro/vite/services/ssr/assets/news-DgZb4qI7.js
 var news = [
 	{
 		year: "2026",
@@ -7,7 +7,7 @@ var news = [
 				year: "2026",
 				date: "12",
 				text: "Serving as an Area Chair for ICML, ICLR, and NeurIPS.",
-				highlight: "Area Chair for ICML, ICLR, and NeurIPS",
+				highlight: "Area Chair",
 				featured: true
 			},
 			{
@@ -21,7 +21,7 @@ var news = [
 				year: "2026",
 				date: "12",
 				text: "Orgnaizing NeurIPS GenAI for Healthcare workshop",
-				highlight: "NeurIPS workshop",
+				highlight: "GenAI for Healthcare",
 				href: "https://genai4health.github.io/2026-NeurIPS/",
 				featured: true
 			},
@@ -46,7 +46,7 @@ var news = [
 				date: "04",
 				text: "AgentFlow, our trainable multi-agent system, selected for an ICLR 2026 Oral (Top 1.1%).",
 				highlight: "ICLR 2026 Oral (Top 1.1%)",
-				href: "https://agentflow.stanford.edu/",
+				href: "",
 				featured: true
 			},
 			{
