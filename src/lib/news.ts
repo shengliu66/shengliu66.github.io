@@ -45,6 +45,13 @@ export const news: NewsGroup[] = [
         href: "",
         featured: true,
       },
+      {
+        year: "2026",
+        date: "7",
+        text: "TextGrad, AgentFlow, and OctoTools have collectively attracted 7,000+ GitHub stars.",
+        highlight: "7,000+ GitHub stars",
+        featured: true,
+      },
       
       // {
       //   year: "2026",
@@ -54,14 +61,7 @@ export const news: NewsGroup[] = [
       //   href: "https://pubmed.ncbi.nlm.nih.gov/40664228/",
       //   featured: true,
       // },
-      {
-        year: "2026",
-        date: "04",
-        text: "AgentFlow, our trainable multi-agent system, selected for an ICLR 2026 Oral (Top 1.1%).",
-        highlight: "ICLR 2026 Oral (Top 1.1%)",
-        href: "",
-        featured: true,
-      },
+      
       {
         year: "2026",
         date: "03",
