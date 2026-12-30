@@ -26,9 +26,10 @@ export const news: NewsGroup[] = [
       {
         year: "2026",
         date: "12",
-        text: "Orgnaizing NeurIPS GenAI for Healthcare workshop",
+        text: "Orgnaized NeurIPS GenAI for Healthcare workshop",
         highlight: "GenAI for Healthcare",
         href: "https://genai4health.github.io/2026-NeurIPS/",
+        featured: true,
       },
       {
         year: "2026",

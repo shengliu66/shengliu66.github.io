@@ -1,4 +1,4 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/news-ZaNesSn5.js
+//#region node_modules/.nitro/vite/services/ssr/assets/news-Y0rMEQrH.js
 var news = [
 	{
 		year: "2026",
@@ -8,13 +8,6 @@ var news = [
 				date: "12",
 				text: "Serving as an Area Chair for ICML, ICLR, and NeurIPS.",
 				highlight: "Area Chair",
-				featured: true
-			},
-			{
-				year: "2026",
-				date: "12",
-				text: "TextGrad, AgentFlow, and OctoTools have collectively attracted 7,000+ GitHub stars.",
-				highlight: "7,000+ GitHub stars",
 				featured: true
 			},
 			{
