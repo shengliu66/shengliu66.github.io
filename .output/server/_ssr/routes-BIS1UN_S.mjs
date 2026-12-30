@@ -1,7 +1,7 @@
 import { n as require_jsx_runtime } from "../_libs/react+tanstack__react-query.mjs";
 import { t as allNews } from "./news-NL060wa0.mjs";
 import { h as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-CavDTYu4.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-BIS1UN_S.js
 var import_jsx_runtime = require_jsx_runtime();
 var focus = [
 	{
@@ -50,7 +50,7 @@ function Home() {
 						}),
 						", working with Prof. James Zou and Prof. Lei Xing. I earned my PhD in Data Science from New York University, where I was fortunate to work with Carlos Fernandez-Granda, Narges Razavian, and Kyunghyun Cho."
 					] }),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "My research focuses on building reliable and auditable AI systems that can reason, adapt, and act in complex real-world environments. I develop methods for robust learning, controllable inference, and agentic AI, with a particular emphasis on scientific discovery and biomedicine. My long-term goal is to build AI that accelerate scientific discovery, deepen our understanding of diseases, and guide the development of new treatments, particularly for aging and neurodegenerative diseases." }),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "My research focuses on building reliable and auditable AI systems that can reason, adapt, and act in complex real-world environments. I develop methods for robust learning, controllable inference, and agentic AI, with a particular emphasis on scientific discovery and biomedicine. My long-term goal is to build AI that accelerate scientific discovery, deepen our understanding of diseases, and guide the development of new treatments, particularly in the areas of metabolism, aging, and neurodegenerative diseases." }),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
 						"Outside of academia, I play tennis and am a certified scuba diver and surfer. Some of that lives on the ",
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Link, {

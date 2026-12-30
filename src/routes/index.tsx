@@ -57,7 +57,7 @@ function Home() {
             <a href="https://stanford.edu" className="link-quiet">
               Stanford University
             </a>, working with Prof. James Zou and Prof. Lei Xing. I earned my PhD in Data Science 
-            from New York University, where I was fortunate to work with Carlos Fernandez-Granda, Narges
+            from New York University, where I was fortunate to work with Prof. Carlos Fernandez-Granda, Narges
              Razavian, and Kyunghyun Cho.
           </p>
           <p>
