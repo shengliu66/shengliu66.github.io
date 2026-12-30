@@ -1,7 +1,7 @@
 import { n as require_jsx_runtime } from "../_libs/react+tanstack__react-query.mjs";
 import { t as allNews } from "./news-BbpWJsyl.mjs";
 import { h as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-CZeMZcjH.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-BIcpdw2R.js
 var import_jsx_runtime = require_jsx_runtime();
 var focus = [
 	{
@@ -134,7 +134,7 @@ function Home() {
 						children: "We are actively seeking students and collaborators with a background in machine learning, large foundation models, AI agents, or AI for medicine."
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
-						href: "mailto:shengl@stanford.edu",
+						href: "mailto:shengliu@nyu.edu",
 						className: "mt-8 inline-block bg-primary px-8 py-3 font-mono text-[11px] uppercase tracking-[0.2em] text-primary-foreground transition-colors duration-300 hover:bg-foreground",
 						children: "Send an Inquiry"
 					})

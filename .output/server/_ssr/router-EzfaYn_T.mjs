@@ -4,7 +4,7 @@ import { n as require_react } from "../_libs/@radix-ui/react-compose-refs+[...].
 import { n as require_jsx_runtime, t as QueryClientProvider } from "../_libs/react+tanstack__react-query.mjs";
 import { c as HeadContent, d as Outlet, f as lazyRouteComponent, g as useRouter, h as Link, m as createRootRouteWithContext, p as createFileRoute, s as Scripts, u as createRouter } from "../_libs/@tanstack/react-router+[...].mjs";
 import { t as QueryClient } from "../_libs/tanstack__query-core.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-T_3_CZ2x.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-EzfaYn_T.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var styles_default = "/assets/styles-BZFx0Ud-.css";
@@ -105,12 +105,12 @@ function SiteSidebar() {
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 						className: "mt-2 text-xs font-medium uppercase tracking-[0.14em] text-foreground/90",
-						children: "Postdoctoral Researcher, Stanford University"
+						children: "Researcher, Google"
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
-						href: "mailto:shengl@stanford.edu",
+						href: "mailto:shengliu@nyu.edu",
 						className: "mt-4 inline-block text-sm font-medium text-primary link-quiet",
-						children: "shengl at stanford dot edu"
+						children: "shengliu at nyu dot edu"
 					})
 				] }),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("nav", {
@@ -299,7 +299,7 @@ function RootComponent() {
 		})
 	});
 }
-var $$splitComponentImporter$3 = () => import("./routes-CZeMZcjH.mjs");
+var $$splitComponentImporter$3 = () => import("./routes-BIcpdw2R.mjs");
 var Route$3 = createFileRoute("/")({
 	head: () => ({ meta: [
 		{ title: "Sheng Liu — Reliable and Adaptive AI for Biomedicine" },
