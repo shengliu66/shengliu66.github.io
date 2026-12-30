@@ -20,7 +20,7 @@ export const news: NewsGroup[] = [
         year: "2026",
         date: "12",
         text: "Serving as an Area Chair for ICML, ICLR, and NeurIPS.",
-        highlight: "Area Chair for ICML, ICLR, and NeurIPS",
+        highlight: "Area Chair",
         featured: true,
       },
       {
@@ -34,7 +34,7 @@ export const news: NewsGroup[] = [
         year: "2026",
         date: "12",
         text: "Orgnaizing NeurIPS GenAI for Healthcare workshop",
-        highlight: "NeurIPS workshop",
+        highlight: "GenAI for Healthcare",
         href: "https://genai4health.github.io/2026-NeurIPS/",
         featured: true,
       },
@@ -60,7 +60,7 @@ export const news: NewsGroup[] = [
         date: "04",
         text: "AgentFlow, our trainable multi-agent system, selected for an ICLR 2026 Oral (Top 1.1%).",
         highlight: "ICLR 2026 Oral (Top 1.1%)",
-        href: "https://agentflow.stanford.edu/",
+        href: "",
         featured: true,
       },
       {

@@ -1,7 +1,7 @@
 import { n as require_jsx_runtime } from "../_libs/react+tanstack__react-query.mjs";
-import { t as allNews } from "./news-NL060wa0.mjs";
+import { t as allNews } from "./news-B6zH07a7.mjs";
 import { h as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-BJXP3uTU.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-GDLiFVC9.js
 var import_jsx_runtime = require_jsx_runtime();
 var focus = [
 	{
@@ -66,7 +66,7 @@ function Home() {
 				className: "mb-8 flex items-baseline justify-between border-b border-[var(--rule)] pb-2",
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", {
 					className: "section-heading",
-					children: "Latest News"
+					children: "News Highlights"
 				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Link, {
 					to: "/news",
 					className: "meta link-quiet",
@@ -74,20 +74,37 @@ function Home() {
 				})]
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
 				className: "space-y-7",
-				children: allNews.slice(0, 5).map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", {
-					className: "group flex gap-8",
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
-						className: "meta w-16 shrink-0 pt-1",
-						children: [
-							item.year,
-							".",
-							item.date
-						]
-					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-						className: "text-[15px] leading-normal text-foreground/90 transition-colors group-hover:text-foreground",
-						children: item.text
-					})]
-				}, `${item.year}-${item.date}-${item.text}`))
+				children: allNews.filter((item) => item.featured).slice(0, 6).map((item) => {
+					const highlight = item.highlight ?? "";
+					const index = highlight ? item.text.indexOf(highlight) : -1;
+					return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", {
+						className: "group flex gap-8",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+							className: "meta w-16 shrink-0 pt-1",
+							children: [
+								item.year,
+								".",
+								item.date
+							]
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+							className: "text-[15px] leading-normal text-foreground/90 transition-colors group-hover:text-foreground",
+							children: index === -1 ? item.text : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
+								item.text.slice(0, index),
+								item.href ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+									href: item.href,
+									target: "_blank",
+									rel: "noopener noreferrer",
+									className: "font-semibold text-foreground hover:underline underline-offset-4",
+									children: highlight
+								}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", {
+									className: "font-semibold text-foreground",
+									children: highlight
+								}),
+								item.text.slice(index + highlight.length)
+							] })
+						})]
+					}, `${item.year}-${item.date}-${item.text}`);
+				})
 			})] }),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", {
 				className: "section-heading mb-8 border-b border-[var(--rule)] pb-2",
