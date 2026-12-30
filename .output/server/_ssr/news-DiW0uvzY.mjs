@@ -1,4 +1,4 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/news-BbpWJsyl.js
+//#region node_modules/.nitro/vite/services/ssr/assets/news-DiW0uvzY.js
 var news = [
 	{
 		year: "2026",
@@ -50,7 +50,7 @@ var news = [
 			{
 				year: "2026",
 				date: "02",
-				text: "Gave invited research seminars at Columbia University, Cornell University, Johns Hopkins University, UNC, University of Wisconsin–Madison, NYU, Ohio State University, and Purdue University.",
+				text: "Invited research seminars at Columbia University, Cornell University, Johns Hopkins University, UNC, University of Wisconsin–Madison, NYU, and Purdue University.",
 				highlight: "invited research seminars",
 				featured: true
 			}

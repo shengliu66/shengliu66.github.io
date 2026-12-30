@@ -71,7 +71,7 @@ export const news: NewsGroup[] = [
       },
       {
         year: "2026",
-        date: "02",
+        date: "Q1",
         text: "Invited research seminars at Columbia University, Cornell University, Johns Hopkins University, UNC, University of Wisconsin–Madison, NYU, and Purdue University.",
         highlight: "invited research seminars",
         featured: true,
