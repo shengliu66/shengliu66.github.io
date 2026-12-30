@@ -76,22 +76,61 @@ function Home() {
 
       <section>
         <div className="mb-8 flex items-baseline justify-between border-b border-[var(--rule)] pb-2">
-          <h3 className="section-heading">Latest News</h3>
+          <h3 className="section-heading">News Highlights</h3>
+
           <Link to="/news" className="meta link-quiet">
             View all
           </Link>
         </div>
+
         <ul className="space-y-7">
-          {allNews.slice(0, 5).map((item) => (
-            <li key={`${item.year}-${item.date}-${item.text}`} className="group flex gap-8">
-              <span className="meta w-16 shrink-0 pt-1">
-                {item.year}.{item.date}
-              </span>
-              <p className="text-[15px] leading-normal text-foreground/90 transition-colors group-hover:text-foreground">
-                {item.text}
-              </p>
-            </li>
-          ))}
+          {allNews
+            .filter((item) => item.featured)
+            .slice(0, 6)
+            .map((item) => {
+              const highlight = item.highlight ?? "";
+              const index = highlight
+                ? item.text.indexOf(highlight)
+                : -1;
+
+              return (
+                <li
+                  key={`${item.year}-${item.date}-${item.text}`}
+                  className="group flex gap-8"
+                >
+                  <span className="meta w-16 shrink-0 pt-1">
+                    {item.year}.{item.date}
+                  </span>
+
+                  <p className="text-[15px] leading-normal text-foreground/90 transition-colors group-hover:text-foreground">
+                    {index === -1 ? (
+                      item.text
+                    ) : (
+                      <>
+                        {item.text.slice(0, index)}
+
+                        {item.href ? (
+                          <a
+                            href={item.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="font-semibold text-foreground hover:underline underline-offset-4"
+                          >
+                            {highlight}
+                          </a>
+                        ) : (
+                          <strong className="font-semibold text-foreground">
+                            {highlight}
+                          </strong>
+                        )}
+
+                        {item.text.slice(index + highlight.length)}
+                      </>
+                    )}
+                  </p>
+                </li>
+              );
+            })}
         </ul>
       </section>
 
