@@ -48,7 +48,7 @@ export const news: NewsGroup[] = [
       {
         year: "2026",
         date: "7",
-        text: "TextGrad, AgentFlow, and OctoTools have collectively attracted 7,000+ GitHub stars.",
+        text: "Opensourced projects e.g. TextGrad, OctoTools have collectively attracted 7,000+ GitHub stars.",
         highlight: "7,000+ GitHub stars",
         featured: true,
       },

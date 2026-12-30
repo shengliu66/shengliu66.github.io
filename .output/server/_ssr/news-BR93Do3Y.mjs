@@ -1,4 +1,4 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/news-CPJCrOA_.js
+//#region node_modules/.nitro/vite/services/ssr/assets/news-BR93Do3Y.js
 var news = [
 	{
 		year: "2026",
@@ -34,10 +34,9 @@ var news = [
 			},
 			{
 				year: "2026",
-				date: "04",
-				text: "AgentFlow, our trainable multi-agent system, selected for an ICLR 2026 Oral (Top 1.1%).",
-				highlight: "ICLR 2026 Oral (Top 1.1%)",
-				href: "",
+				date: "7",
+				text: "TextGrad, AgentFlow, and OctoTools have collectively attracted 7,000+ GitHub stars.",
+				highlight: "7,000+ GitHub stars",
 				featured: true
 			},
 			{
