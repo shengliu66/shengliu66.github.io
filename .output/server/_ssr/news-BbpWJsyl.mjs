@@ -1,4 +1,4 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/news-Cvkp1oqC.js
+//#region node_modules/.nitro/vite/services/ssr/assets/news-BbpWJsyl.js
 var news = [
 	{
 		year: "2026",
@@ -29,7 +29,7 @@ var news = [
 				date: "11",
 				text: "Our multidisciplinary AI agentic board is accepted at Nature BME.",
 				highlight: "Nature BME",
-				href: "https://arxiv.org/abs/2603.21597",
+				href: "",
 				featured: true
 			},
 			{

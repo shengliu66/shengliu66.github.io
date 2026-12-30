@@ -208,7 +208,7 @@ function Framework() {
       <div className="grid grid-cols-5 items-end gap-2 text-center text-[10px] text-muted-foreground">
         <div><ScanLine className="mx-auto mb-1 size-[18px] text-primary" strokeWidth={1.4} />Imaging</div>
         <div><Database className="mx-auto mb-1 size-[18px] text-primary" strokeWidth={1.4} />EHR</div>
-        <div><Activity className="mx-auto mb-1 size-[18px] text-primary" strokeWidth={1.4} />Notes</div>
+        <div><Activity className="mx-auto mb-1 size-[18px] text-primary" strokeWidth={1.4} />Sensor</div>
         <div><Network className="mx-auto mb-1 size-[18px] text-primary" strokeWidth={1.4} />Genomics</div>
         <div><BrainCircuit className="mx-auto mb-1 size-[18px] text-primary" strokeWidth={1.4} />Knowledge</div>
       </div>
