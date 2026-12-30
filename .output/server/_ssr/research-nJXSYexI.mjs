@@ -5,7 +5,7 @@ import { a as HeartPulse, c as Database, d as ArrowRight, f as Activity, i as Ne
 import { t as Slot } from "../_libs/radix-ui__react-slot.mjs";
 import { n as clsx, t as cva } from "../_libs/class-variance-authority+clsx.mjs";
 import { t as twMerge } from "../_libs/tailwind-merge.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/research-CLf__K-2.js
+//#region node_modules/.nitro/vite/services/ssr/assets/research-nJXSYexI.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var research_noisy_labels_default = "/assets/research-noisy-labels-DmYrKYu_.jpg";
@@ -306,7 +306,7 @@ function Framework() {
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Activity, {
 						className: "mx-auto mb-1 size-[18px] text-primary",
 						strokeWidth: 1.4
-					}), "Notes"] }),
+					}), "Sensor"] }),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Network, {
 						className: "mx-auto mb-1 size-[18px] text-primary",
 						strokeWidth: 1.4

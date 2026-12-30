@@ -1,4 +1,4 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-DXud-HIC.js
+//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-C4ChNMT4.js
 var tsrStartManifest = () => ({ routes: {
 	__root__: {
 		filePath: "/Users/shengliu/Dropbox/webpage/sheng-website/src/routes/__root.tsx",
@@ -8,32 +8,32 @@ var tsrStartManifest = () => ({ routes: {
 			"/news",
 			"/research"
 		],
-		preloads: ["/assets/index-_ravGB6N.js"],
+		preloads: ["/assets/index-Ce81eVDm.js"],
 		scripts: [{ attrs: {
 			type: "module",
 			async: !0,
-			src: "/assets/index-_ravGB6N.js"
+			src: "/assets/index-Ce81eVDm.js"
 		} }]
 	},
 	"/": {
 		filePath: "/Users/shengliu/Dropbox/webpage/sheng-website/src/routes/index.tsx",
 		children: void 0,
-		preloads: ["/assets/routes-Cdnk0Ja6.js", "/assets/news-CN-xlDm9.js"]
+		preloads: ["/assets/routes-SFjqEuVi.js", "/assets/news-CN-xlDm9.js"]
 	},
 	"/gallery": {
 		filePath: "/Users/shengliu/Dropbox/webpage/sheng-website/src/routes/gallery.tsx",
 		children: void 0,
-		preloads: ["/assets/gallery-DY5B7OZG.js"]
+		preloads: ["/assets/gallery-B1yfzhbl.js"]
 	},
 	"/news": {
 		filePath: "/Users/shengliu/Dropbox/webpage/sheng-website/src/routes/news.tsx",
 		children: void 0,
-		preloads: ["/assets/news-BvDdgOO7.js", "/assets/news-CN-xlDm9.js"]
+		preloads: ["/assets/news-CiJoEeii.js", "/assets/news-CN-xlDm9.js"]
 	},
 	"/research": {
 		filePath: "/Users/shengliu/Dropbox/webpage/sheng-website/src/routes/research.tsx",
 		children: void 0,
-		preloads: ["/assets/research-B-UhgFez.js"]
+		preloads: ["/assets/research-CPLtmwZy.js"]
 	}
 } });
 //#endregion

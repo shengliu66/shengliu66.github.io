@@ -155,7 +155,7 @@ function Home() {
           large foundation models, AI agents, or AI for medicine.
         </p>
         <a
-          href="mailto:shengl@stanford.edu"
+          href="mailto:shengliu@nyu.edu"
           className="mt-8 inline-block bg-primary px-8 py-3 font-mono text-[11px] uppercase tracking-[0.2em] text-primary-foreground transition-colors duration-300 hover:bg-foreground"
         >
           Send an Inquiry

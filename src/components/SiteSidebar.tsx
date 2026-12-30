@@ -35,10 +35,10 @@ export function SiteSidebar() {
         <div>
           <h1 className="text-3xl tracking-tight">Sheng Liu</h1>
           <p className="mt-2 text-xs font-medium uppercase tracking-[0.14em] text-foreground/90">
-            Postdoctoral Researcher, Stanford University
+            Researcher, Google
           </p>
-          <a href="mailto:shengl@stanford.edu" className="mt-4 inline-block text-sm font-medium text-primary link-quiet">
-            shengl at stanford dot edu
+          <a href="mailto:shengliu@nyu.edu" className="mt-4 inline-block text-sm font-medium text-primary link-quiet">
+            shengliu at nyu dot edu
           </a>
         </div>
 
